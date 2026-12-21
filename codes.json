@@ -1,5 +1,30 @@
 [
   {
+    "title": "NARUTOXSASUKE",
+    "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
+    "isActive": true
+  },
+  {
+    "title": "SHINOBIUPDATE",
+    "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
+    "isActive": true
+  },
+  {
+    "title": "UZUMAKI",
+    "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
+    "isActive": true
+  },
+  {
+    "title": "UCHIHA",
+    "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
+    "isActive": true
+  },
+  {
+    "title": "SORRYFORWAIT",
+    "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
+    "isActive": true
+  },
+  {
     "title": "RIMURUUPDATE",
     "reward": "50 Power Shards, 75 Passive Shards, 12 Secret Chests, 100 Clan Rerolls, 10 Aura Crates, 8 Cosmetic Crates",
     "isActive": true
